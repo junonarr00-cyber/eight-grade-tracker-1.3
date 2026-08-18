@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Eight Grade Tracker</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+ 
+<html lang="pl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Eight Grade Tracker</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="app">
+
+
+<nav>
+
+<header>
+
+<h1>
+🌌 EIGHT GRADE TRACKER
+</h1>
+
+<p>
+health • studying • growth
+</p>
+
+</header>
+
+
+<button class="tab active">
+🏠 Dashboard
+</button>
+
+
+<button class="tab">
+📅 Calendar
+</button>
+
+
+<button class="tab">
+📚 Study
+</button>
+
+
+<button class="tab">
+💚 Well Being
+</button>
+
+
+<button class="tab">
+📊 Statistics
+</button>
+
+
+<button class="tab">
+🏆 Achievements
+</button>
+
+
+<button class="tab">
+⚙️ Settings
+</button>
+
+
+</nav>
+
+
+
+<main>
+
+
+<!-- DASHBOARD -->
+
+<section class="page active">
+
+
+<div class="card">
+
+<h2>
+🎮 Player
+</h2>
+
+
+<h3>
+Level:
+<span id="level">
+1
+</span>
+</h3>
+
+
+<div class="bar">
+
+<div id="xpBar"></div>
+
+</div>
+
+
+<p>
+XP:
+<span id="xp">
+0
+</span>
+/1000
+</p>
+
+
+<p>
+🪙 Coins:
+<span id="coins">
+0
+</span>
+</p>
+
+
+</div>
+
+<div class="card">
+
+<h2>
+📅 Upcoming Events
+</h2>
+
+<div id="upcomingEvents">
+
+No upcoming events.
+
+</div>
+
+</div>
+</section>
+
+
+
+
+
+<!-- CALENDAR -->
+
+
+<section class="page">
+
+
+<div class="card">
+
+
+<h2>
+📅 Calendar
+</h2>
+
+
+<div class="calendarHeader">
+
+<button id="prevMonth">
+⬅️
+</button>
+
+
+<h3 id="monthName">
+
+</h3>
+
+
+<button id="nextMonth">
+➡️
+</button>
+
+</div>
+
+
+<div class="weekdays">
+
+<div>Pon</div>
+<div>Wt</div>
+<div>Śr</div>
+<div>Czw</div>
+<div>Pt</div>
+<div>Sob</div>
+<div>Nd</div>
+
+</div>
+
+
+
+<div id="calendar">
+
+</div>
+
+
+</div>
+
+
+
+<div class="card">
+
+
+<h2>
+Selected day
+</h2>
+
+
+<div id="selectedDay">
+
+Click a day
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<!-- STUDY -->
+
+
+<section class="page">
+
+
+<div class="card">
+
+
+<h2>
+📖 Reading
+</h2>
+
+
+
+<label>
+Book title
+</label>
+
+
+<input id="bookTitle" placeholder="Book name">
+
+
+
+<label>
+Pages
+</label>
+
+
+<input id="bookPages" type="number" placeholder="Number of pages">
+
+
+
+<label>
+Deadline
+</label>
+
+
+<input id="bookDeadline" type="date">
+<p id="readingInfo">
+
+</p>
+
+
+<button id="saveBook">
+Save book
+</button>
+
+
+
+<hr>
+
+
+
+<div id="readingProgress">
+
+No book added.
+
+</div>
+
+
+<h3>
+📖 Today's reading
+</h3>
+
+
+<input id="pagesReadToday" type="number" placeholder="Pages read today">
+
+
+<button id="saveReading">
+Save progress
+</button>
+
+
+
+<hr>
+
+
+
+<h2>
+📚 Today's study
+</h2>
+
+
+<div id="studySubjects">
+
+
+<label>
+<input type="checkbox" class="subject" value="Polish">
+Polish
+</label>
+
+<input type="number" id="minutesPolish" placeholder="Minutes" min="0">
+
+
+
+<label>
+<input type="checkbox" class="subject" value="Math">
+Math
+</label>
+
+<input type="number" id="minutesMath" placeholder="Minutes" min="0">
+
+
+
+<label>
+<input type="checkbox" class="subject" value="English">
+English
+</label>
+
+<input type="number" id="minutesEnglish" placeholder="Minutes" min="0">
+
+
+
+<label>
+<input type="checkbox" class="subject" value="Biology">
+Biology
+</label>
+
+<input type="number" id="minutesBiology" placeholder="Minutes" min="0">
+
+
+
+<label>
+<input type="checkbox" class="subject" value="Chemistry">
+Chemistry
+</label>
+
+<input type="number" id="minutesChemistry" placeholder="Minutes" min="0">
+
+
+
+<label>
+<input type="checkbox" class="subject" value="Physics">
+Physics
+</label>
+
+<input type="number" id="minutesPhysics" placeholder="Minutes" min="0">
+
+
+
+<label>
+<input type="checkbox" class="subject" value="Geography">
+Geography
+</label>
+
+<input type="number" id="minutesGeography" placeholder="Minutes" min="0">
+
+
+
+<label>
+<input type="checkbox" class="subject" value="History">
+History
+</label>
+
+<input type="number" id="minutesHistory" placeholder="Minutes" min="0">
+
+
+
+<label>
+<input type="checkbox" class="subject" value="Civics">
+Civics
+</label>
+
+<input type="number" id="minutesCivics" placeholder="Minutes" min="0">
+
+
+
+<label>
+<input type="checkbox" class="subject" value="German">
+German
+</label>
+
+<input type="number" id="minutesGerman" placeholder="Minutes" min="0">
+
+
+
+<label>
+<input type="checkbox" class="subject" value="IT">
+IT
+</label>
+
+<input type="number" id="minutesIT" placeholder="Minutes" min="0">
+
+
+
+<button id="saveStudy">
+💾 Save today's study
+</button>
+  <div id="studySummary">
+
+</div>
+
+<div id="studySummary">
+
+</div>
+</div>
+
+
+
+
+
+
+<div class="card">
+
+
+<h2>
+📝 Notes
+</h2>
+
+
+<textarea id="notes" placeholder="Write your notes..."></textarea>
+
+
+<button id="saveNotes">
+Save notes
+</button>
+
+
+</div>
+
+
+
+<div class="card">
+
+<h2>
+⚔️ Daily Quests
+</h2>
+
+<div id="dailyQuests">
+</div>
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- CHARACTER -->
+
+
+<section class="page">
+
+
+<div class="card">
+
+
+<h2>
+💚 Well Being
+</h2>
+
+
+
+<h3>
+😴 Sleep
+</h3>
+
+
+<p>
+Sleep Score
+</p>
+
+
+<input
+id="sleepScore"
+type="number"
+min="0"
+max="100"
+placeholder="Apple Watch score"
+>
+
+
+<button id="saveSleep">
+Save sleep score
+</button>
+  
+<div id="sleepResult">
+
+</div>
+<hr>
+
+<h3>
+🏃 Physical Activity
+</h3>
+
+<p>
+Active calories
+</p>
+
+<input
+id="activityCalories"
+type="number"
+min="0"
+placeholder="Apple Watch kcal"
+>
+
+<button id="saveActivity">
+Save activity
+</button>
+
+<div id="activityResult">
+
+</div>
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<!-- STATISTICS -->
+
+
+<section class="page">
+<div class="card">
+
+<h2>
+📊 Statistics
+</h2>
+
+</div>
+
+
+<!-- STUDY TIME -->
+
+<div class="card">
+
+<h2>
+📚 Study Time
+</h2>
+
+<div id="studyStatistics">
+
+No study data yet.
+
+</div>
+
+</div>
+
+
+<!-- WELL BEING -->
+
+<div class="card">
+
+<h2>
+😴 Well Being
+</h2>
+
+<div id="wellBeingStatistics">
+
+No well being data yet.
+
+</div>
+
+</div>
+
+
+<!-- READING -->
+
+<div class="card">
+
+<h2>
+📖 Reading
+</h2>
+
+<div id="readingStatistics">
+
+No reading data yet.
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+
+
+<!-- ACHIEVEMENTS -->
+<section class="page">
+
+<div class="card">
+
+<h2>
+🏆 Achievements
+</h2>
+
+<div id="achievements">
+
+<!-- achievements will appear here -->
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+
+<!-- SETTINGS -->
+
+
+<section class="page">
+
+
+<div class="card">
+
+
+<h2>
+⚙️ Settings
+</h2>
+
+
+<button id="resetSave">
+Reset everything
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+</main>
+
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
+
+</body>
+
+<script src="script.js"></script>
+
+</html>
